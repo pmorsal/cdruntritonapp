@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Keystores y secretos locales
+*.keystore
+*.jks
+local.properties
+
+# (Opcional) Google services.
+# Si NO quieres versionarlo, descomenta la línea de abajo:
+# app/google-services.json
+
+# Crashlytics / Sentry
+crashlytics-build.properties
+
+# NDK / cache / capturas
+.cxx/
+captures/
+
+# Logs y artefactos
+*.log
+*.apk
+*.aab

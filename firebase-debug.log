@@ -1,0 +1,83 @@
+[debug] [2025-03-04T18:46:15.784Z] ----------------------------------------------------------------------
+[debug] [2025-03-04T18:46:15.786Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\agust\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init functions
+[debug] [2025-03-04T18:46:15.787Z] CLI Version:   13.32.0
+[debug] [2025-03-04T18:46:15.787Z] Platform:      win32
+[debug] [2025-03-04T18:46:15.787Z] Node Version:  v22.14.0
+[debug] [2025-03-04T18:46:15.787Z] Time:          Tue Mar 04 2025 19:46:15 GMT+0100 (hora estándar de Europa central)
+[debug] [2025-03-04T18:46:15.787Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-04T18:46:15.790Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-03-04T18:46:15.972Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-04T18:46:15.972Z] > authorizing via signed-in user (agustinmoran_mdp@hotmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\CDRuntriton
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[debug] [2025-03-04T18:46:16.313Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-03-04T18:46:16.313Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-03-04T18:46:19.814Z] Using project from CLI flag: cdruntriton-88011
+[debug] [2025-03-04T18:46:19.815Z] Checked if tokens are valid: false, expires at: 1740865393042
+[debug] [2025-03-04T18:46:19.815Z] Checked if tokens are valid: false, expires at: 1740865393042
+[debug] [2025-03-04T18:46:19.815Z] > refreshing access token with scopes: []
+[debug] [2025-03-04T18:46:19.816Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-03-04T18:46:19.816Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-04T18:46:19.986Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-03-04T18:46:19.986Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-04T18:46:20.000Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/cdruntriton-88011 [none]
+[debug] [2025-03-04T18:46:20.327Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/cdruntriton-88011 200
+[debug] [2025-03-04T18:46:20.327Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/cdruntriton-88011 {"projectId":"cdruntriton-88011","projectNumber":"457613066175","displayName":"CDRuntriton","name":"projects/cdruntriton-88011","resources":{"hostingSite":"cdruntriton-88011","locationId":"europe-west"},"state":"ACTIVE","etag":"1_7db5c4d8-f5ef-4b8c-a2e9-4a71eac1b03f"}
+[info] i  Using project cdruntriton-88011 (CDRuntriton) 
+[info] 
+=== Functions Setup
+[debug] [2025-03-04T18:46:20.348Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-04T18:46:20.348Z] > authorizing via signed-in user (agustinmoran_mdp@hotmail.com)
+[debug] [2025-03-04T18:46:20.348Z] [iam] checking project cdruntriton-88011 for permissions ["firebase.projects.get"]
+[debug] [2025-03-04T18:46:20.349Z] Checked if tokens are valid: true, expires at: 1741117578986
+[debug] [2025-03-04T18:46:20.349Z] Checked if tokens are valid: true, expires at: 1741117578986
+[debug] [2025-03-04T18:46:20.349Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/cdruntriton-88011:testIamPermissions [none]
+[debug] [2025-03-04T18:46:20.349Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/cdruntriton-88011:testIamPermissions x-goog-quota-user=projects/cdruntriton-88011
+[debug] [2025-03-04T18:46:20.349Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/cdruntriton-88011:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-04T18:46:21.099Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/cdruntriton-88011:testIamPermissions 200
+[debug] [2025-03-04T18:46:21.100Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/cdruntriton-88011:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-04T18:46:21.101Z] Checked if tokens are valid: true, expires at: 1741117578986
+[debug] [2025-03-04T18:46:21.101Z] Checked if tokens are valid: true, expires at: 1741117578986
+[debug] [2025-03-04T18:46:21.102Z] Checked if tokens are valid: true, expires at: 1741117578986
+[debug] [2025-03-04T18:46:21.102Z] Checked if tokens are valid: true, expires at: 1741117578986
+[debug] [2025-03-04T18:46:21.102Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-03-04T18:46:21.102Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/cdruntriton-88011
+[debug] [2025-03-04T18:46:21.104Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-03-04T18:46:21.104Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/cdruntriton-88011
+[debug] [2025-03-04T18:46:22.043Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/runtimeconfig.googleapis.com 200
+[debug] [2025-03-04T18:46:22.043Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-03-04T18:46:22.069Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/cloudfunctions.googleapis.com 200
+[debug] [2025-03-04T18:46:22.069Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/cdruntriton-88011/services/cloudfunctions.googleapis.com [omitted]
+[info] 
+Detected existing codebase(s): default
+
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+

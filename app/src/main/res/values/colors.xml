@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#FF0000</color> <!-- Define tu color principal aquí -->
+    <color name="primaryDarkColor">#D32F2F</color> <!-- Define el color oscuro del tema -->
+    <color name="accentColor">#FF4081</color> <!-- Define el color de acento aquí -->
+    <color name="backgroundColor">#FFFFFF</color> <!-- Define el color de fondo -->
+    <color name="ic_splash_screen_background">#FFFFFF</color>
+
+
+</resources>

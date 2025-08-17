@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- imágenes (ya las tenías) -->
+    <cache-path name="images" path="images/"/>
+    <external-cache-path name="ext_images" path="images/"/>
+    <files-path name="files" path="images/"/>
+    <external-files-path name="ext_files_pictures" path="Pictures/"/>
+
+    <!-- ✅ PDFs en EXTERNAL app-specific: /Android/data/<pkg>/files/Documents/recibos/... -->
+    <external-files-path
+        name="docs_external_recibos"
+        path="Documents/recibos/"/>
+
+    <!-- ✅ PDFs en EXTERNAL app-specific: /Android/data/<pkg>/files/Documents/tickets/... -->
+    <external-files-path
+        name="docs_external_tickets"
+        path="Documents/tickets/"/>
+
+    <!-- (opcional) rutas equivalentes en INTERNAL /data/data/<pkg>/files/... -->
+    <files-path name="docs_internal_recibos" path="documents/recibos/"/>
+    <files-path name="docs_internal_tickets" path="documents/tickets/"/>
+
+</paths>
