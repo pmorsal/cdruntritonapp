@@ -1,0 +1,22 @@
+# Normaliza los finales de línea a LF en el repositorio
+* text=auto eol=lf
+
+# Asegura LF en scripts Unix/Gradle
+*.sh text eol=lf
+gradlew text eol=lf
+
+# Mantén CRLF en scripts de Windows
+*.bat text eol=crlf
+gradlew.bat text eol=crlf
+
+# Archivos binarios (sin conversión ni diffs)
+*.png  binary -diff
+*.jpg  binary -diff
+*.jpeg binary -diff
+*.webp binary -diff
+*.gif  binary -diff
+*.pdf  binary -diff
+*.aab  binary -diff
+*.apk  binary -diff
+*.keystore binary -diff
+*.jks  binary -diff
